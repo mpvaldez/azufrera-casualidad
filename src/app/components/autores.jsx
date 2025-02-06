@@ -1,9 +1,27 @@
-import React from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
-import autores from "@/content/autores";
 
 
 const Autores = () => {
+
+  const [autores, setAutores] = useState([])
+
+
+  useEffect(() => {
+      async function fetchData() {
+        
+        const response = await fetch('/autores.json');
+        if (!response.ok) {
+          return <div>Error al cargar el contenido.</div>;
+        }
+        const data = await response.json();
+        setAutores(data);
+        
+        
+      }
+      fetchData()
+  }, [])
+
   return (
     <div>
       <h2 className="major">Autores</h2>
