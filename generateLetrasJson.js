@@ -2,8 +2,8 @@ const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
 
-const letrasDir = path.join(__dirname, 'src/content/letras');
-const outputFilePath = path.join(__dirname, 'src/content/letras.json');
+const letrasDir = path.join(__dirname, 'public/letras');
+const outputFilePath = path.join(__dirname, 'public/letras.json');
 
 const generateLetrasJson = () => {
   const files = fs.readdirSync(letrasDir);
