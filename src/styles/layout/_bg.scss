@@ -28,14 +28,15 @@
 		&:before {
 			@include vendor('transition', 'background-color #{_duration(bg)} ease-in-out');
 			@include vendor('transition-delay', '#{_duration(intro)}');
-			background-image: linear-gradient(to top, #{_palette(bg-overlay)}, #{_palette(bg-overlay)}),
-							  url('/images/bg1.jpg');
-			background-size: auto,
-							 cover;
-			background-position: center,
-								 center;
-			background-repeat: no-repeat,
-							   no-repeat;
+			background-image: linear-gradient(
+				to top,
+				rgba(_palette(bg-overlay), 0.4),
+				rgba(_palette(bg-overlay), 0.4)
+			),
+			url('/images/bg2.jpg');
+			background-size: auto, cover;
+			background-position: center, center;
+			background-repeat: no-repeat, no-repeat;
 			z-index: 2;
 		}
 

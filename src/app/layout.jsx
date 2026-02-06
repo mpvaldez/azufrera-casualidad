@@ -15,19 +15,19 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <title>Cancionero Digital</title>
-        <meta name="title" content="Cancionero Digital" />
+        <title>Establecimiento Azufrero Salta</title>
+        <meta name="title" content="Establecimiento Azufrero Salta" />
         <meta name="description" content="" />
 
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://cancionero.digital/" />
-        <meta property="og:title" content="Cancionero Digital" />
+        <meta property="og:title" content="Establecimiento Azufrero Salta" />
         <meta property="og:description" content="" />
         <meta property="og:image" content="https://presionar.com/img/frame.jpg" />
 
         <meta property="twitter:card" content="summary_large_image" />
         <meta property="twitter:url" content="https://cancionero.digital/" />
-        <meta property="twitter:title" content="Cancionero Digital" />
+        <meta property="twitter:title" content="Establecimiento Azufrero Salta" />
         <meta property="twitter:description" content="" />
         <meta property="twitter:image" content="https://presionar.com/img/frame.jpg" />
         <link rel="shortcut icon" href="/favicon.png" />

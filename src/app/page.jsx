@@ -1,11 +1,10 @@
 'use client'
 import React, { useState, useEffect, useCallback } from "react";
-import Link from 'next/link';
 import Image from "next/image";
 
-import Autores from "./components/autores";
-import Letras from "./components/letras";
-import Sobre from "./components/sobre";
+import Azufreros from "./components/azufreros";
+import Historia from "./components/historia";
+import CTA from "./components/cta";
 
 import stylesheet from '@/styles/main.scss'
 
@@ -42,7 +41,7 @@ const IndexPage = () => {
     const renderComponent = (id, content) => (
         <article
           id={id}
-          className={`${component === id ? "active" : ""} ${componentTimeout ? "timeout" : ""} ${component === "letras" ? "expand" : ""}`}
+          className={`${component === id ? "active" : ""} ${componentTimeout ? "timeout" : ""} expand`}
           style={{ display: component === id ? "block" : "none" }}
         >
           {content}
@@ -60,34 +59,36 @@ const IndexPage = () => {
             <div id="wrapper">
                 {/* Header and Nav */}
                 <header id="header" style={timeout ? {display: 'none'} : {}}>
-                    <div className="logo">
-                    <Image src="/images/cuchi6.png" width={1000} height={1000} style={{ width: '100%', height: '100%' }} alt="Imagen Sobre el cancionero" />
+                    {/* <div className="logo">
+                    <Image src="/images/trencito.jpeg" width={1000} height={1000} style={{ width: '100%', height: '100%' }} alt="Imagen Sobre el cancionero" />
                     </div>
-                    <div className="content">
-                        <div className="inner">
-                            <h1>Cancionero Digital</h1>
-                            <p>de música folklorica argentina</p>
-                        </div>
-                    </div>
+               */}
                     <nav>
                         <ul>
-                            <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('letras')}}>Letras</button></li>
-                            <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('autores')}}>Autores</button></li>
-                            <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('sobre')}}>El cancionero</button></li>
+                            <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('historia')}}>Historia</button></li>
+                            {/* <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('azufreros')}}>Azufreros</button></li> */}
+                            {/* <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('cta')}}>Tu memoria</button></li> */}
                         </ul>
-                    </nav>
+                    </nav>      
+                    <div className="content">
+                        <div className="inner">
+                            <h2>Establecimiento azufrero salta</h2>
+                            <p>memoria viva de una vida en la mina</p>
+                        </div>
+                    </div>
                 </header>
 
                 {/* Main */}
                 <div id="main" style={{ display: timeout ? "flex" : "none" }}>
-                    {renderComponent("letras", <Letras />)}
-                    {renderComponent("autores", <Autores />)}
-                    {renderComponent("sobre", <Sobre />)}
+                    {renderComponent("historia", <Historia />)}
+                    {/* {renderComponent("azufreros", <Azufreros />)} */}
+                    {/* {renderComponent("cta ", <CTA />)} */}
                 </div>
                 
                 {/* Footer */}
                 <footer id="footer" style={timeout ? {display: 'none'} : {}}>
-                    <p className="copyright">cortesía de <a href="https://vallisto.digital" target="_blank">@vallisto.digital</a></p>
+                    {/* <p className="copyright">cortesía de <a href="https://vallisto.digital" target="_blank">@vallisto.digital</a></p> */}
+                    <p className="copyright"><a href="https://instagram.com/joelajalla" target="_blank">📷 @joelajalla</a></p>
                 </footer>
             </div>
             <div id="bg" />
