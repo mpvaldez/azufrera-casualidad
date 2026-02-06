@@ -74,8 +74,25 @@
 		}
 
 		@include breakpoint(small) {
+			display: block;
+			width: 100% !important;
+			max-width: 100% !important;
+
 			&.main {
 				margin: (_size(element-margin) * 1) 0;
+			}
+
+			&.left,
+			&.right {
+				float: none;
+				width: 100% !important;
+				max-width: 100% !important;
+				padding: 0;
+				top: 0;
+			}
+
+			img {
+				width: 100%;
 			}
 		}
 

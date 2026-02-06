@@ -83,3 +83,20 @@
     }
   }
 }
+
+@include breakpoint(small) {
+  .card {
+    flex-direction: column;
+
+    .card-image {
+      width: 100%;
+      flex: 0 0 100%;
+      height: auto;
+
+      img {
+        width: 100%;
+        display: block;
+      }
+    }
+  }
+}
