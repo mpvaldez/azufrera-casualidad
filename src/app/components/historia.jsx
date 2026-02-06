@@ -8,6 +8,14 @@ const Historia = () => {
     <div>
       <h2 className="major">Historia de la azufrera</h2>
 
+      <span className="image left" style={{ width: "28%", maxWidth: "28%" }}>
+        <img
+          src="/images/archivo/PHOTO-2025-11-11-08-14-29.jpg"
+          alt="Foto de acto civil en la plaza del campamento"
+          style={{ width: "100%" }}
+        />
+      </span>      
+
       <p>
         La Azufrera empieza a escribir su historia en 1941. El interés de los
         hermanos de la familia García Pinto por incursionar en las actividades
@@ -20,6 +28,13 @@ const Historia = () => {
         vega, a la cual nombró “Vega de La Casualidad”, por el momento que había
         vivido.
       </p>
+      <span className="image right" style={{ width: "28%", maxWidth: "28%" }}>
+        <img
+          src="/images/archivo/IMG_6191.JPG"
+          alt="Foto del personal en obras"
+          style={{ width: "100%" }}
+        />
+      </span>            
       <p>
         Desde entonces, empezó la explotación del mineral bajo la firma
         “Compañía Azufrera Argentina S.A.” que contaría en sus primeros años con
@@ -45,6 +60,13 @@ const Historia = () => {
         utilizarlo en la obtención de ácido sulfúrico y sulfuro de carbono para
         pólvora negra y para la elaboración de insecticidas.
       </p>
+      <span className="image left" style={{ width: "28%", maxWidth: "28%" }}>
+        <img
+          src="/images/archivo/PHOTO-2025-11-11-08-14-27.jpg"
+          alt="Foto de personas bailando ante el retorno de la ciudad"
+          style={{ width: "100%" }}
+        />
+      </span>            
       <p>
         Es el 10 de agosto de 1951 que la DGFM logra obtener el total accionario
         del yacimiento y el catastro toma por nombre “Establecimiento Azufrero de
@@ -52,13 +74,13 @@ const Historia = () => {
         personal militar hasta el día de su cierre.
       </p>
 
-      <span className="image fit" style={{ width: "70%", margin: "0 auto" }}>
+      {/* <span className="image fit" style={{ width: "70%", margin: "0 auto" }}>
         <img
           src="/images/archivo/IMG_4556.JPG"
           alt="Instalaciones y casas del campamento"
           style={{ width: "100%" }}
         />
-      </span>
+      </span> */}
 
       <h3 className="mt-3">VIDA Y TRABAJO</h3>
       <p>
@@ -73,6 +95,13 @@ const Historia = () => {
         herramientas, hospital, usina eléctrica, teléfono, red cloacal y agua
         corriente, y acceso por ruta pavimentada.
       </p>
+      <span className="image right" style={{ width: "28%", maxWidth: "28%" }}>
+        <img
+          src="/images/archivo/IMG_4555.JPG"
+          alt="Foto de acto en honor al día del azufrero e independencia de Bolivia"
+          style={{ width: "100%" }}
+        />
+      </span>             
       <p>
         Si bien la planta se encontraba en operación durante las 24 horas, los
         turnos eran rotativos cada 8/10 horas. Los trabajos eran variados y
@@ -89,6 +118,13 @@ const Historia = () => {
         etc. Además de ser un motivo de encuentro, estos equipos servían como
         pretextos para las reuniones de la organización sindical.
       </p>
+      <span className="image left" style={{ width: "28%", maxWidth: "28%" }}>
+        <img
+          src="/images/archivo/IMG_4549.JPG"
+          alt="Foto de agrupación de comparsa de la familia Torres"
+          style={{ width: "100%" }}
+        />
+      </span>            
       <p>
         Dentro de las actividades sociales, también se destaca el “Centro
         Boliviano”, quien organizaba bailes y comidas para los compatriotas del
@@ -102,6 +138,7 @@ const Historia = () => {
         difuntos organizaban las mesas de escaleras y se visitaba el cementerio
         para rendir homenaje a las personas fallecidas.
       </p>
+         
       <p>
         Por su parte los más pequeños se las ingeniaban para imaginar escenarios
         divertidos. Tras asistir a las funciones semanales del cine, imitaban
@@ -118,18 +155,19 @@ const Historia = () => {
         Son demasiados los relatos que recuerdan la vida en la Azufrera.
       </p>
 
+
+
+      <h3>CIERRE Y RETORNO</h3>
       <span
-        className="image left"
-        style={{ width: "28%", maxWidth: "28%" }}
+        className="image main"
+        style={{ width: "100%", maxWidth: "100%" }}
       >
         <img
-          src="/images/archivo/IMG_6184.JPG"
-          alt="Vida cotidiana en el campamento"
+          src="/images/archivo/_DSC0197.jpg"
+          alt="Foto de ex habitante de la Casualidad recorriendo el campamento"
           style={{ width: "100%" }}
         />
       </span>
-
-      <h3>CIERRE Y RETORNO</h3>
       <p>
         Con la llegada de la dictadura militar y las politicas neoliberales que
         alentaban el achicamiento estatal, las decisiones del ministro Martinez
@@ -142,20 +180,22 @@ const Historia = () => {
         todos corrieron con esa suerte ya que algunos tuvieron que transitar un
         duro momento en situaciones de calle.
       </p>
-      <p>
-        El 22 de noviembre se recuerda como el dia en el que el ultimo operario
-        dejo la azufrera poniendo un candado simbolico de su cierre. a pesar de
-        esto, la memoria azufrera no ha cerrado e incontables veces sus
-        trabajadores vieron la oportunidad de reunirse y re
-      </p>
-
-      <span className="image fit" style={{ width: "70%", margin: "0 auto" }}>
+      <span className="image right" style={{ width: "50%", maxWidth: "50%" }}>
         <img
-          src="/images/archivo/PHOTO-2025-11-11-08-14-27.jpg"
-          alt="Memoria y retorno a la azufrera"
+          src="/images/archivo/_DSC0270.jpg"
+          alt="Foto de azufreros en el cerro estrella"
           style={{ width: "100%" }}
         />
-      </span>
+      </span>            
+      <p>
+      El 22 de noviembre se recuerda como el dia en el que el ultimo operario dejo la azufrera poniendo un candado simbolico de su cierre. A pesar de esto, la memoria azufrera no ha cerrado e incontables veces sus trabajadores vieron la oportunidad de reunirse y recordar los años mineros. 
+      </p>
+      <p>
+        Estas reuniones fueron el hincapié para los familiares, que a partir del 2000, empezaron los primeros aventurados en el retorno. Así desde el 2005 hasta la actualidad de manera ininterrumpida desde el 4 de diciembre al 8 de diciembre se organizan y viajan al antiguo campamento para rememorar sus cotidianidades de la infancia.
+      </p>      
+
+
+
 
     </div>
   );

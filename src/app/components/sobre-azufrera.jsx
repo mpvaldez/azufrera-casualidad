@@ -5,13 +5,18 @@ const SobreAzufrera = () => {
     <div>
       <h2 className="major">Sobre la azufrera</h2>
 
-      <span className="image main" style={{ width: "70%", margin: "0 auto" }}>
+
+      <span className="image left" style={{ width: "20%", maxWidth: "20%" }}>
         <img
-          src="/images/archivo/227b751f-3096-4f9b-a395-7da9945cd72d.jpg"
-          alt="Vista general de la azufrera"
+          // src="/images/archivo/3fc0d194-755c-4a20-b321-5d10a8593a24.jpg"
+          src="/images/archivo/IMG_6186.JPG"
+          alt="Arco de entrada al Establecimiento Azufrero Salta"
           style={{ width: "100%" }}
         />
       </span>
+
+
+
 
       <p className="mt-3">
         La azufrera como es conocida entre sus trabajadores y nativos, funcionó
@@ -45,6 +50,13 @@ const SobreAzufrera = () => {
         campamento para visitar sus antiguas casas y cuidar del cementerio donde
         yacen los mineros caídos en sus labores.
       </p>
+      <span className="image right" style={{ width: "40%", maxWidth: "40%" }}>
+        <img
+          src="/images/archivo/PHOTO-2025-11-11-08-14-25.jpg"
+          alt="Foto de operarios en la usina de la azufrera"
+          style={{ width: "100%" }}
+        />
+      </span>      
       <p>
         Esta página busca visibilizar la historia de familiares y trabajadores
         que habitaron el Campamento La Casualidad. Personas que hicieron su vida

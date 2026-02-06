@@ -7,8 +7,8 @@ const Ubicacion = () => {
 
       <span className="image left" style={{ width: "28%", maxWidth: "28%" }}>
         <img
-          src="/images/archivo/3fc0d194-755c-4a20-b321-5d10a8593a24.jpg"
-          alt="Archivo fotográfico de la azufrera"
+          src="/images/archivo/IMG_6189.JPG"
+          alt="Fotos de trabajadores durante un viaje en colectivo a la casualidad"
           style={{ width: "100%" }}
         />
       </span>
@@ -37,6 +37,13 @@ const Ubicacion = () => {
         tras un día entero de viaje a la Estación de Caipe, allí se subían a un
         colectivo que recorría 69 km hasta llegar al campamento.
       </p>
+      <span className="image right" style={{ width: "28%", maxWidth: "28%" }}>
+        <img
+          src="/images/archivo/IMG_6190.JPG"
+          alt="Foto de personas en diferentes vehiculos en la mina"
+          style={{ width: "100%" }}
+        />
+      </span>      
       <p>
         Hoy en día, sin la red ferroviaria disponible, para llegar hasta allí, se
         debe ir en vehículo por la Ruta 51 hasta llegar al cruce con la ruta
@@ -45,13 +52,7 @@ const Ubicacion = () => {
         la ruta 27 sigue siendo la que conecta a Mina La Casualidad.
       </p>
 
-      <span className="image right" style={{ width: "28%", maxWidth: "28%" }}>
-        <img
-          src="/images/archivo/7bbd7b1f-6247-4bc0-992d-9d558081d216.jpg"
-          alt="Campamento y rutas de acceso"
-          style={{ width: "100%" }}
-        />
-      </span>
+
     </div>
   );
 };
