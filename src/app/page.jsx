@@ -15,6 +15,7 @@ const IndexPage = () => {
     const [componentTimeout, setComponentTimeout] = useState(false);
     const [component, setComponent] = useState("");
     const [loading, setLoading] = useState("is-loading");
+    const [bgImage, setBgImage] = useState("");
 
     useEffect(() => {
         const timeoutId = setTimeout(() => {
@@ -22,6 +23,12 @@ const IndexPage = () => {
         }, 100);
 
         return () => clearTimeout(timeoutId);
+    }, []);
+
+    useEffect(() => {
+        const bgImages = ["/images/bg/1.jpg", "/images/bg/3.jpg", "/images/bg/4.jpg"];
+        const randomImage = bgImages[Math.floor(Math.random() * bgImages.length)];
+        setBgImage(randomImage);
     }, []);
 
     const handleOpenComponent = useCallback((component) => {
@@ -105,7 +112,7 @@ const IndexPage = () => {
                     <p className="copyright"><a href="https://instagram.com/joelajalla" target="_blank">📷 y 🛠️ @joelajalla</a></p>
                 </footer>
             </div>
-            <div id="bg" />
+            <div id="bg" style={{ "--bg-image": `url(${bgImage})` }} />
         </div>
     );
 };

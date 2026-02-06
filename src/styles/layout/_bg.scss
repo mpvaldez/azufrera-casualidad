@@ -28,12 +28,13 @@
 		&:before {
 			@include vendor('transition', 'background-color #{_duration(bg)} ease-in-out');
 			@include vendor('transition-delay', '#{_duration(intro)}');
+			background-color: #000;
 			background-image: linear-gradient(
 				to top,
 				rgba(_palette(bg-overlay), 0.4),
 				rgba(_palette(bg-overlay), 0.4)
 			),
-			url('/images/bg2.jpg');
+			var(--bg-image, none);
 			background-size: auto, cover;
 			background-position: center, center;
 			background-repeat: no-repeat, no-repeat;
