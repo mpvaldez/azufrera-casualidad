@@ -4,6 +4,8 @@ import Image from "next/image";
 
 import Azufreros from "./components/azufreros";
 import Historia from "./components/historia";
+import SobreAzufrera from "./components/sobre-azufrera";
+import Ubicacion from "./components/ubicacion";
 import CTA from "./components/cta";
 
 import stylesheet from '@/styles/main.scss'
@@ -65,7 +67,18 @@ const IndexPage = () => {
                */}
                     <nav>
                         <ul>
-                            <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('historia')}}>Historia</button></li>
+                            <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('sobre-azufrera')}}>
+                                <i className="bi bi-minecart-loaded" aria-hidden="true"></i> La azufrera
+                                </button>
+                            </li>
+                            <li>
+                                <button onClick={(ev) => {ev.preventDefault();handleOpenComponent('ubicacion')}}>
+                                    <i className="bi bi-geo-alt" aria-hidden="true"></i> Ubicación
+                                </button>
+                            </li>
+                            <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('historia')}}>
+                                <i className="bi bi-book" aria-hidden="true"></i> Historia
+                                </button></li>
                             {/* <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('azufreros')}}>Azufreros</button></li> */}
                             {/* <li><button onClick={(ev) => {ev.preventDefault();handleOpenComponent('cta')}}>Tu memoria</button></li> */}
                         </ul>
@@ -80,6 +93,8 @@ const IndexPage = () => {
 
                 {/* Main */}
                 <div id="main" style={{ display: timeout ? "flex" : "none" }}>
+                    {renderComponent("sobre-azufrera", <SobreAzufrera />)}
+                    {renderComponent("ubicacion", <Ubicacion />)}
                     {renderComponent("historia", <Historia />)}
                     {/* {renderComponent("azufreros", <Azufreros />)} */}
                     {/* {renderComponent("cta ", <CTA />)} */}
@@ -87,8 +102,7 @@ const IndexPage = () => {
                 
                 {/* Footer */}
                 <footer id="footer" style={timeout ? {display: 'none'} : {}}>
-                    {/* <p className="copyright">cortesía de <a href="https://vallisto.digital" target="_blank">@vallisto.digital</a></p> */}
-                    <p className="copyright"><a href="https://instagram.com/joelajalla" target="_blank">📷 @joelajalla</a></p>
+                    <p className="copyright"><a href="https://instagram.com/joelajalla" target="_blank">📷 y 🛠️ @joelajalla</a></p>
                 </footer>
             </div>
             <div id="bg" />
